@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSearch Widget - Demo</title>
+    <link rel="stylesheet" href="demo.css">
+    <link rel="stylesheet" href="../search-widget.css">
+</head>
+<body>
+    <div class="demo-container">
+        <!-- Header -->
+        <header class="demo-header">
+            <h1 class="demo-title">SmartSearch Widget</h1>
+            <p class="demo-subtitle">可嵌入任何网站的极简搜索插件</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="demo-main">
+            <!-- Demo Sections -->
+            <section class="demo-section">
+                <h2 class="section-title">默认主题</h2>
+                <div class="demo-search-container">
+                    <div class="search-widget search-widget-light">
+                        <div class="search-widget-input-wrapper">
+                            <input 
+                                type="text" 
+                                class="search-widget-input" 
+                                id="light-theme-input" 
+                                placeholder="搜索文章…" 
+                                autocomplete="off"
+                                aria-label="Search"
+                            />
+                            <span class="search-widget-icon">🔍</span>
+                        </div>
+                        <div class="search-widget-results" id="light-theme-results" style="display: none;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="demo-section">
+                <h2 class="section-title">暗色主题</h2>
+                <div class="demo-search-container demo-dark">
+                    <div class="search-widget search-widget-dark">
+                        <div class="search-widget-input-wrapper">
+                            <input 
+                                type="text" 
+                                class="search-widget-input" 
+                                id="dark-theme-input" 
+                                placeholder="搜索文章…" 
+                                autocomplete="off"
+                                aria-label="Search"
+                            />
+                            <span class="search-widget-icon">🔍</span>
+                        </div>
+                        <div class="search-widget-results" id="dark-theme-results" style="display: none;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Search Suggestions -->
+            <section class="demo-section">
+                <h2 class="section-title">试着搜索这些关键词</h2>
+                <div class="suggestions">
+                    <span class="suggestion-tag" data-keyword="pricing">pricing</span>
+                    <span class="suggestion-tag" data-keyword="dashboard">dashboard</span>
+                    <span class="suggestion-tag" data-keyword="blog">blog</span>
+                    <span class="suggestion-tag" data-keyword="login">login</span>
+                    <span class="suggestion-tag" data-keyword="about">about</span>
+                    <span class="suggestion-tag" data-keyword="product">product</span>
+                    <span class="suggestion-tag" data-keyword="UI">UI</span>
+                    <span class="suggestion-tag" data-keyword="tutorial">tutorial</span>
+                    <span class="suggestion-tag" data-keyword="API">API</span>
+                    <span class="suggestion-tag" data-keyword="contact">contact</span>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="demo-footer">
+            <section class="demo-info">
+                <h3>如何购买</h3>
+                <p>联系我们获取企业版授权：<a href="mailto:contact@example.com">contact@example.com</a></p>
+            </section>
+
+            <section class="demo-info">
+                <h3>如何集成</h3>
+                <pre class="code-block">
+&lt;link rel="stylesheet" href="search-widget.css" /&gt;
+&lt;script src="search-widget.js"&gt;&lt;/script&gt;
+
+&lt;div id="my-search"&gt;&lt;/div&gt;
+
+&lt;script&gt;
+  new SearchWidget({
+    container: "#my-search",
+    placeholder: "搜索文章…",
+    theme: "light",
+    search: async (query) =&gt; {
+      // 自定义搜索逻辑
+    }
+  });
+&lt;/script&gt;</pre>
+            </section>
+        </footer>
+    </div>
+
+    <script src="demo.js"></script>
+</body>
+</html>

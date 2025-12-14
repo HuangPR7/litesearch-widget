@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiteSearch Widget - Demo</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" href="../meili-search-widget/favicon.ico" type="image/svg+xml">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">LiteSearch Widget</a>
+            <ul class="nav-links">
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#customers">Customers</a></li>
+                <li><a href="#how-to-use">How to Use</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="language-selector">
+                    <option value="en">English</option>
+                    <option value="zh">中文</option>
+                    <option value="ja">日本語</option>
+                    <option value="ko">한국어</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1 data-i18n="heroTitle">Supercharge Your Website with Instant Search</h1>
+        <p data-i18n="heroSubtitle">Give your visitors a lightning-fast, beautiful search experience without any technical setup</p>
+    </section>
+
+    <!-- Language Buttons -->
+    <div class="language-buttons">
+        <button class="language-button active" data-lang="en">🇺🇸 English</button>
+        <button class="language-button" data-lang="zh">🇨🇳 中文</button>
+        <button class="language-button" data-lang="ja">🇯🇵 日本語</button>
+        <button class="language-button" data-lang="ko">🇰🇷 한국어</button>
+        <button class="language-button" data-lang="fr">🇫🇷 Français</button>
+        <button class="language-button" data-lang="de">🇩🇪 Deutsch</button>
+    </div>
+
+    <!-- Demo Section -->
+    <section class="demo-section" id="demo">
+        <div class="demo-container">
+            <div class="demo-header">
+                <h2 data-i18n="demoTitle">Try It Yourself</h2>
+                <p data-i18n="demoSubtitle">Search anything to see the widget in action</p>
+            </div>
+            <div class="search-demo">
+                <h3 data-i18n="searchDemoTitle">Search Demo</h3>
+                    <div class="search-container">
+                        <div class="static-search">
+                            <div class="meili-search-input-wrapper">
+                                <input class="static-search-input" type="text" placeholder="Search..." aria-label="Search" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="features-container">
+            <div class="features-header">
+                <h2 data-i18n="featuresTitle">Why Choose Our Search Widget?</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 data-i18n="feature1Title">Instant Results for Your Visitors</h3>
+                    <p data-i18n="feature1Desc">Keep your audience engaged with search results delivered in milliseconds, no more waiting.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3 data-i18n="feature2Title">Matches Your Website's Style</h3>
+                    <p data-i18n="feature2Desc">A clean, modern design that seamlessly integrates with your website's existing aesthetics.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3 data-i18n="feature3Title">Find What They're Looking For</h3>
+                    <p data-i18n="feature3Desc">Smart fuzzy search finds relevant results even with typos, with clear highlighting of matches.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💻</div>
+                    <h3 data-i18n="feature4Title">No Technical Skills Required</h3>
+                    <p data-i18n="feature4Desc">Copy and paste a single script tag to add powerful search to your website in seconds.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3 data-i18n="feature5Title">Speak Their Language</h3>
+                    <p data-i18n="feature5Desc">Built-in support for multiple languages to serve your global audience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3 data-i18n="feature6Title">Works Everywhere</h3>
+                    <p data-i18n="feature6Desc">Perfectly optimized for desktop, tablet, and mobile devices - your search works for everyone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customers Section -->
+    <section class="customers-section" id="customers">
+        <div class="customers-container">
+            <div class="customers-header">
+                <h2 data-i18n="customersTitle">Perfect for Every Website</h2>
+            </div>
+            <div class="customers-grid">
+                <div class="customer-card">
+                    <h3 data-i18n="customer1Title">Bloggers & Content Creators</h3>
+                    <p data-i18n="customer1Desc">Help your readers find content quickly with powerful search capabilities.</p>
+                </div>
+                <div class="customer-card">
+                    <h3 data-i18n="customer2Title">Small Business Owners</h3>
+                    <p data-i18n="customer2Desc">Add professional search functionality to your company website without coding.</p>
+                </div>
+                <div class="customer-card">
+                    <h3 data-i18n="customer3Title">SaaS Developers</h3>
+                    <p data-i18n="customer3Desc">Enhance your product with a fast, reliable search experience for users.</p>
+                </div>
+                <div class="customer-card">
+                    <h3 data-i18n="customer4Title">Theme & Template Authors</h3>
+                    <p data-i18n="customer4Desc">Include a premium search feature in your themes and templates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Use Section -->
+    <section class="how-to-use" id="how-to-use">
+        <div class="how-to-use-container">
+            <div class="how-to-use-header">
+                <h2 data-i18n="howToUseTitle">Get Started in 60 Seconds</h2>
+            </div>
+            
+            <!-- Only Need Section -->
+            <div class="code-section">
+                <h3 data-i18n="onlyNeed">Add Search to Your Website in 2 Simple Steps</h3>
+                <p style="margin-bottom: 20px;" data-i18n="copyScript">No servers, no databases, no technical expertise required</p>
+                <div class="code-block">
+                    <pre>&lt;!-- Step 1: Add the script tag to your HTML --&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/meili-search-widget@1.0.0/dist/meili-search-widget.min.js"&gt;&lt;/script&gt;
+
+&lt;!-- Step 2: Add this where you want the search widget to appear --&gt;
+&lt;div data-meili-search
+     data-meili-host="https://your-meilisearch-instance.com"
+     data-index-name="your-index"
+     data-placeholder="Search..."&gt;&lt;/div&gt;</pre>
+                </div>
+                <p style="margin-top: 20px; font-weight: 600; color: #0067b8;">✨ <span data-i18n="sellingPoint1">No server required</span> | <span data-i18n="sellingPoint2">No backend needed</span> | <span data-i18n="sellingPoint3">No database deployment</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>LiteSearch Widget</h4>
+                    <p>A beautiful, embeddable search widget powered by Meilisearch</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="#demo">Demo</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#customers">Customers</a></li>
+                        <li><a href="#how-to-use">How to Use</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://github.com/meilisearch/meilisearch">Meilisearch</a></li>
+                        <li><a href="https://docs.meilisearch.com/">Meilisearch Docs</a></li>
+                        <li><a href="https://github.com/yourusername/meili-search-widget">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footerText">LiteSearch Widget - Simple, powerful search for every website</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Include widget CSS for consistent appearance -->
+    <link rel="stylesheet" href="./lib/meili-search-widget.css">
+
+    <!-- Include demo script for mock data and language support -->
+    <script src="./demo.js"></script>
+</body>
+</html>

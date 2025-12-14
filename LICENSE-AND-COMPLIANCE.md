@@ -1,0 +1,1 @@
+This project is MIT licensed. When integrating third-party services like Meilisearch, ensure you follow their licenses and terms. Do not misuse official trademarks or logos. Consult legal professionals for commercial deployments with significant scale.

@@ -1,0 +1,30 @@
+{
+  "name": "meili-search-widget",
+  "version": "1.0.0",
+  "description": "LiteSearch Widget – embeddable search for small sites (Meilisearch)",
+  "main": "dist/litesearch-widget.min.js",
+  "scripts": {
+    "dev": "node server/dev.js",
+    "start": "node server/index.js",
+    "build": "echo 'UMD bundle already provided in dist/'",
+    "lint": "echo 'no linter configured'",
+    "test": "echo 'no tests yet'",
+    "publish": "echo 'use npm publish after verifying'"
+  },
+  "keywords": [
+    "meilisearch",
+    "widget",
+    "search",
+    "vanilla",
+    "umd"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "meilisearch": "^0.54.0"
+  }
+}
