@@ -25,12 +25,14 @@ jobs:
       - name: Prepare site folder (keep demo path)
         run: |
           rm -rf site
-          mkdir -p site
-          cp -r demo site/demo
+          mkdir -p site/demo
+          cp -r demo/* site/demo/
+          ls -la site
 
-      - name: Upload Pages artifact
+      - name: Upload Pages artifact (github-pages)
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages
           path: site
 
   deploy:
